@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2004,A,0,Based on data from EGI-ODD. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,180,B50,PT,2025-08-11T00:00:00,2020,15.7
+2012,A,0,Based on data from EGI-ODD. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,180,B50,PT,2025-08-11T00:00:00,2020,16.4
+2020,A,0,Based on data from EGI-ODD. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,180,B50,PT,2025-08-11T00:00:00,2020,15.0

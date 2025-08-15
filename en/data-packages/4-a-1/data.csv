@@ -1,0 +1,35 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACC_HNDWSH,180,ISCED11_1,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACC_HNDWSH,180,ISCED11_2,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACC_HNDWSH,180,ISCED11_3,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,NA Data extracted on 25 February 2025.,SE_ACS_CMPTR,180,AGG_2_3,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,NA Data extracted on 25 February 2025.,SE_ACS_CMPTR,180,ISCED11_1,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,NA Data extracted on 25 February 2025.,SE_ACS_CMPTR,180,ISCED11_2,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,NA Data extracted on 25 February 2025.,SE_ACS_CMPTR,180,ISCED11_3,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_1,PT,2025-03-05T00:00:00,2023,9.3567
+2019,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_1,PT,2025-03-05T00:00:00,2023,16.60916
+2021,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_1,PT,2025-03-05T00:00:00,2023,11.04071
+2023,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_1,PT,2025-03-05T00:00:00,2023,9.95369
+2015,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_2,PT,2025-03-05T00:00:00,2023,13.72487
+2021,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_2,PT,2025-03-05T00:00:00,2023,4.70518
+2023,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_2,PT,2025-03-05T00:00:00,2023,11.69041
+2015,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_3,PT,2025-03-05T00:00:00,2023,13.72487
+2021,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_3,PT,2025-03-05T00:00:00,2023,8.29454
+2023,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,180,ISCED11_3,PT,2025-03-05T00:00:00,2023,11.69041
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_H2O,180,ISCED11_1,PT,2025-03-05T00:00:00,2023,0.0
+2019,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_H2O,180,ISCED11_1,PT,2025-03-05T00:00:00,2023,38.51601
+2023,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_H2O,180,ISCED11_1,PT,2025-03-05T00:00:00,2023,37.33822
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_H2O,180,ISCED11_2,PT,2025-03-05T00:00:00,2023,0.0
+2023,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_H2O,180,ISCED11_2,PT,2025-03-05T00:00:00,2023,36.59392
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_H2O,180,ISCED11_3,PT,2025-03-05T00:00:00,2023,0.0
+2023,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_H2O,180,ISCED11_3,PT,2025-03-05T00:00:00,2023,36.59392
+2015,A,0,This data point is NIL for the submitting nation.,NA Data extracted on 25 February 2025.,SE_ACS_INTNT,180,AGG_2_3,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,NA Data extracted on 25 February 2025.,SE_ACS_INTNT,180,ISCED11_1,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,NA Data extracted on 25 February 2025.,SE_ACS_INTNT,180,ISCED11_2,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,NA Data extracted on 25 February 2025.,SE_ACS_INTNT,180,ISCED11_3,PT,2025-03-05T00:00:00,2015,0.0
+2023,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_SANIT,180,ISCED11_1,PT,2025-03-05T00:00:00,2023,72.77628
+2023,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_SANIT,180,ISCED11_2,PT,2025-03-05T00:00:00,2023,77.48228
+2023,A,0,,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_SANIT,180,ISCED11_3,PT,2025-03-05T00:00:00,2023,77.48228
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_INF_DSBL,180,ISCED11_1,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_INF_DSBL,180,ISCED11_2,PT,2025-03-05T00:00:00,2015,0.0
+2015,A,0,This data point is NIL for the submitting nation.,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_INF_DSBL,180,ISCED11_3,PT,2025-03-05T00:00:00,2015,0.0

@@ -1,0 +1,31 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00059
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00064
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00123
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00119
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00115
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00513
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0128
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0323
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.03127
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.03223
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02199
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.03127
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.03223
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,180,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02199
+2010,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",0.0
+2013,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",450.0
+2014,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",500.0
+2015,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",1000.0
+2016,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",1000.0
+2017,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",1000.0
+2018,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",4620.0
+2019,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",11900.0
+2020,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",31000.0
+2021,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",31000.0
+2022,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",33000.0
+2023,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,None,NUMBER,2025-03-24T00:00:00,2023,"Le taux de collecte de données sur les FAI a été de 48%, ces chiffres sont susceptibles dextre mis à jour prochainement",23267.0
+2021,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,31000.0
+2022,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,33000.0
+2023,A,0,Autorité de Régulation de la Poste et des Télécommunications,IT_NET_BBNDN,180,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,23267.0

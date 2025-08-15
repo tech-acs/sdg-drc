@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2004,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Congo, Dem. Rep. - Enquete 1-2-3 sur l'Emploi, le Secteur Informel et les Conditions de Vie des Menages 2012",SH_XPD_EARN10,180,PT,2024-12-03T00:00:00,2012,5.81
+2012,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Congo, Dem. Rep. - Enquete 1-2-3 sur l'Emploi, le Secteur Informel et les Conditions de Vie des Menages 2012",SH_XPD_EARN10,180,PT,2024-12-03T00:00:00,2012,4.82
+2004,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Congo, Dem. Rep. - Enquete 1-2-3 sur l'Emploi, le Secteur Informel et les Conditions de Vie des Menages 2012",SH_XPD_EARN25,180,PT,2024-12-03T00:00:00,2012,0.84
+2012,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","Congo, Dem. Rep. - Enquete 1-2-3 sur l'Emploi, le Secteur Informel et les Conditions de Vie des Menages 2012",SH_XPD_EARN25,180,PT,2024-12-03T00:00:00,2012,0.61

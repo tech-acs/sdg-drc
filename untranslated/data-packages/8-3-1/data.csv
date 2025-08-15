@@ -1,0 +1,22 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,None,Y_GE15,None,PT,2025-03-15T00:00:00,2020,98.62
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,None,Y_GE15,None,PT,2025-03-15T00:00:00,2020,97.34
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,None,Y_GE15,None,PT,2025-03-15T00:00:00,2020,96.76
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2012,99.56
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2012,99.44
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2012,96.25
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2012,93.91
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,F,Y_GE15,None,PT,2025-03-15T00:00:00,2020,99.3
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,F,Y_GE15,None,PT,2025-03-15T00:00:00,2020,98.67
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,F,Y_GE15,None,PT,2025-03-15T00:00:00,2020,97.82
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2012,99.67
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2012,99.66
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2012,97.88
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2012,96.33
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,M,Y_GE15,None,PT,2025-03-15T00:00:00,2020,97.92
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,M,Y_GE15,None,PT,2025-03-15T00:00:00,2020,96.04
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - Indicator Cluster Survey,SL_ISV_IFEM,180,M,Y_GE15,None,PT,2025-03-15T00:00:00,2020,95.74
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2012,99.41
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2012,99.15
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2012,95.32
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing | Break in series: Methodology revised,LFS - Survey on Employment and household's living conditions,SL_ISV_IFEM,180,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2012,92.36
